@@ -16,9 +16,8 @@ The R whywhere package provides species distribution modelling with advanced fea
     >install_github("davids99us/whywhere", build_vignettes = FALSE)
 
 ### Documentation
-    >?whywhere
+    >?ww
 
 ### Example
     >result=ww(Bradypus_Pres,Bradypus_files)
-    >plot(result)
     >plot.dseg(result)
