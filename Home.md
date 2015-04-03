@@ -14,6 +14,7 @@ The R whywhere package provides species distribution modelling with advanced fea
 ### To install development version in R
     >library(devtools)
     >install_github("davids99us/whywhere")
+    >library(whywhere)
 
 ### Documentation
 Main wrapper function
