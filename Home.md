@@ -7,7 +7,7 @@ The R whywhere package provides species distribution modelling with advanced fea
 * scales linearly on number of data sets
 * implements the species modelling algorithm called WhyWhere documented in the article 
     "Improving ecological niche models by data mining large environmental datasets for surrogate models" 
-    by David R.B. Stockwell in Ecological Modelling Volume 192, Issues 1–2, 15 February 2006, Pages 188–196.
+    by David R.B. Stockwell in Ecological Modelling Volume 192, Issues 1–2, 15 February 2006, Pages 188–196. [PDF](http://arxiv.org/abs/q-bio/0511046)
 
 ##Installation
 
